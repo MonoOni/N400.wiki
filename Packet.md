@@ -18,9 +18,9 @@ This is 20 bytes.
 
 * Server ID: A 2-byte integer. This represents what service is beinmg talked to. Even though services have their own TCP/IP ports, they could be misaddressed, and signon requires a signon service exchange over the service's port.
 
-* CS instance: A 4-byte integer. This field's purpose is unkknown to me.
+* CS instance: A 4-byte integer. This field's purpose is unknown to me.
 
-* Correlation ID: A 4-byte integer. This field marks "conversations" of packet strings to be identified.
+* Correlation ID: A 4-byte integer. This field marks "conversations" of packets to be identified.
 
 * Template length: A 2-byte integer. This is the amount of bytes until field-addressable data can be accessed. Information in the "teplate" area is generally accessed directly by offset, not with an "LLCP."
 
