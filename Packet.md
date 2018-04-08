@@ -2,7 +2,7 @@
 
 AS/400 protocols in general, use structured packets and usually have field-addressable data, somewhat like RIFF.
 
-Assume all fields are unsigned unless otherwise stated. When documents ask for "-1" they usually mean the maximimum value of an unsigned type.
+Assume all fields are unsigned unless otherwise stated. When documents ask for "-1" they usually mean the maximimum value of an unsigned type. All data is big endian.
 
 Strings can vary wildly, either fixed-size EBCDIC padded with spaces, (0x40; which appears as `@` in ASCII) big-endian UTF-16 values, or ASCII/UTF-8 strings.
 
