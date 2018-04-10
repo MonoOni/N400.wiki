@@ -6,7 +6,7 @@ Assume all data is unsigned and big-endian unless otherwise stated. When documen
 
 Strings can vary wildly, either fixed-size EBCDIC padded with spaces, (0x40; which appears as `@` in ASCII) big-endian UTF-16 values, or ASCII/UTF-8 strings.
 
-Data can be stored as stored in the fields, or in the template area; I'm unsure why some things do one way, others do it the other way, and more others do a mix. I speculate it may have to do with these packets being formed by data from a 5250 form?
+Data can be stored as stored in the fields, or in the template area; I'm unsure why some things do one way, others do it the other way, and more others do a mix. I speculate it may have to do with these packets being formed by data from a 5250 form; with template data being unchangeable data for the command (which could then be `memcpy`'d into a struct?) and variable-length field data through a separate API?
 
 In general, assume the protocol for services will be consistent with themselves, not others.
 
