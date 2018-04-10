@@ -2,9 +2,11 @@
 
 AS/400 protocols in general, use structured packets and usually have field-addressable data, somewhat like RIFF.
 
-Assume all fields are unsigned unless otherwise stated. When documents ask for "-1" they usually mean the maximimum value of an unsigned type. All data is big endian.
+Assume all data is unsigned and big-endian unless otherwise stated. When documents ask for "-1" they usually mean the maximimum value of an unsigned type.
 
 Strings can vary wildly, either fixed-size EBCDIC padded with spaces, (0x40; which appears as `@` in ASCII) big-endian UTF-16 values, or ASCII/UTF-8 strings.
+
+Data can be stored as stored in the fields, or in the template area; I'm unsure why some things do one way, others do it the other way, and more others do a mix. I speculate it may have to do with these packets being formed by data from a 5250 form?
 
 In general, assume the protocol for services will be consistent with themselves, not others.
 
