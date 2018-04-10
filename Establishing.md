@@ -6,7 +6,7 @@ This doesn't document the fields of all the needed packets, but it gives a high-
 
 This isn't essential, but useful as I believe ports can be reassigned by the server, and the port mapper is a good way to ensure that the server is up.
 
-The port mapper is a service that simply matches server names to their ports. You give it a string, it returns the port number as a big-endian ushort. Names generally start with "as-" and end with "-s" for the TLS version.
+The port mapper is a service that simply matches server names to their ports. You give it a string, it returns a status code and the port number as a big-endian ushort. Names generally start with "as-" and end with "-s" for the TLS version.
 
 # Establishing a connection
 
