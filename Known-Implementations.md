@@ -1,5 +1,7 @@
 This page tries to document all known implementations of the AS/400 TCP/IP protocols.
 
+<!-- I believe there may be some implementations in Python or Ruby, for accessing remote DB2/400 -->
+
 Name|Language|Implements
 -|-|-
 [JT400](http://jt400.sourceforge.net/) and child projects like JTOpenLite | Java | Everything?
